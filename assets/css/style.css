@@ -1,0 +1,18 @@
+/* #region common */
+
+  /* CSS reset */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+  }
+
+  img {
+    width: 100%;
+  }
+
+  body {
+    background-color: cornflowerblue;
+  }
+
+/* #region common */
