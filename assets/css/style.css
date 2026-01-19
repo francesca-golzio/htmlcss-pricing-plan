@@ -22,12 +22,14 @@
     background-color: rgba(255, 0, 255, 0.058);
   }
 
-  .container {
+  .page_container {
     min-width: 645px;
     display: flex;
+    justify-content: center;
+    /* margin: 0 auto; */
   }
   
-  .container_width {
+  .container_contenct_width {
     padding-left: 30px;
     padding-right: 30px;
   }
@@ -95,3 +97,6 @@ header {
     }
 
 /* #endregion header */
+
+
+
