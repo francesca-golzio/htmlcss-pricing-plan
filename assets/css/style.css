@@ -7,12 +7,21 @@
     box-sizing: content-box;
   }
 
+  :root {
+    /* Color palette */
+    --highlight-color: #6500ff;
+    --dark-grey: #818181;
+    --light-grey: #e3e3e3;
+    --white: #fff;
+    
+  }
+
   img {
     width: 100%;
   }
 
   body {
-    background-color: cornflowerblue;
+    /* background-color: cornflowerblue; */
   }
 
 /* #region common */
