@@ -22,19 +22,11 @@
     background-color: rgba(255, 0, 255, 0.058);
   }
 
-  .page_container {
-    min-width: 645px;
-    /* display: flex;
-    justify-content: center;
-    flex-direction: column; */
-    /* margin: 0 auto; */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
   }
   
-  .content_container {
-    width: 100%;
-    padding-left: 30px;
-    padding-right: 30px;
-  }
 
   /* img {
     width: 100%;
@@ -44,18 +36,36 @@
     font-family: Arial, Helvetica, sans-serif;
   }
 
+  button {
+    border: none;
+    background-color: transparent;
+  }
+
 /* #region common */
 
 /* #region header */
 
 header {
-  color: var(--dark-grey);
-  
+  color: var(--dark-grey);  
 }
   header h1 {
     color: var(--black);
   }
-  
+  .price_toggles {
+    text-align: end;
+  }  
+    button.price_toggle {
+      margin-left: 20px;
+      color: var(--dark-grey);
+    }
+      .price_toggle > .bi {
+        font-size: 1.5rem;
+      }
+      
+      .price_toggle > .bi-toggle-on {
+        color: var(--black);
+      }
+
 
 /* #endregion header */
 
