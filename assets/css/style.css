@@ -138,7 +138,23 @@ header {
         font-size: 1.8rem;
       }
     }
-      
+      div.card.emphasis {
+        background-color: var(--highlight-color);
+        
+
+        button {
+          background-color: var(--white);
+          color: var(--highlight-color);
+        }
+
+        & * {
+          color: var(--white);
+        }
+        span.discount {
+          color: var(--black);
+        }
+
+      }
 
 
 /* #endregion main */
