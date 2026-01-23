@@ -80,15 +80,17 @@ header {
 
 
   .cards{
-    width: 300px;
+    /* width: 300px; */
     display: flex;
-    justify-content: center;
+    /* justify-content: center; */
+    flex-wrap: wrap;
+    gap: 15px;
   }
 
     div.card {
       /* height: 300px; */
-      width: 100%;
-      padding: 25px;;
+      max-width: calc( 100% / 3 - ( 15 * 2 ) / 3 );
+      padding: 25px;
       border-radius: 20px;
       box-shadow: 0px 5px 12px 0px var(--light-grey);
       display: flex;
